@@ -1,0 +1,13 @@
+﻿PUBLIC_DOMAIN=tuo-dominio.example.com
+ACME_EMAIL=tua-email@example.com
+POSTGRES_DB=liveminimal
+POSTGRES_USER=liveminimal
+POSTGRES_PASSWORD=cambia_questa_password
+DB_URL=jdbc:postgresql://postgres:5432/liveminimal
+DB_USER=liveminimal
+DB_PASSWORD=cambia_questa_password
+STREAM_HOST=tuo-dominio.example.com
+STREAM_RTMP_PORT=1940
+STREAM_APP=live
+STREAM_PUBLIC_RTMP_BASE_URL=rtmp://tuo-dominio.example.com:1940/live
+STREAM_PUBLIC_PLAYBACK_BASE_URL=https://tuo-dominio.example.com/live

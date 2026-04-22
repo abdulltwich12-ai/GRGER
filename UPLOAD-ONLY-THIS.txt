@@ -1,0 +1,4 @@
+﻿Carica su GitHub tutto il contenuto di questa cartella.
+Non aggiungere runtime.env con credenziali reali.
+Usa provider-env.txt o crea runtime.env direttamente sulla VPS.
+Porta RTMP di default del bundle: 1940.
